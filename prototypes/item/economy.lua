@@ -1,4 +1,4 @@
-local item_icons = "__administratorio__/graphics/icons/"
+local item_icons = "__administratorio-2-1-fork__/graphics/icons/"
 local space_age_enabled = require("feature_flags").space_age_enabled()
 
 local function biter_role_icons(biter_icon, tint, overlay_icon)

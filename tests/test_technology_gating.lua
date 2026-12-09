@@ -341,7 +341,7 @@ test("printing technology does not unlock the petition counter", function()
 end)
 
 test("administrative bureaucracy owns only the early greenhouse wood bootstrap", function()
-  assert_true(technologies["administrative-bureaucracy"].icon == "__administratorio__/graphics/technology/greenhouse.png",
+  assert_true(technologies["administrative-bureaucracy"].icon == "__administratorio-2-1-fork__/graphics/technology/greenhouse.png",
     "administrative-bureaucracy should use the greenhouse technology icon")
   assert_true(technologies["administrative-bureaucracy"].icon_size == 128,
     "administrative-bureaucracy should use the 128px greenhouse technology icon size")
@@ -358,7 +358,7 @@ test("administrative bureaucracy owns only the early greenhouse wood bootstrap",
 end)
 
 test("admin station capacity upgrades are tiered and chain correctly", function()
-  local expected_icon = "__administratorio__/graphics/technology/admin-station-capacity-v2.png"
+  local expected_icon = "__administratorio-2-1-fork__/graphics/technology/admin-station-capacity-v2.png"
   for level = 1, 8 do
     local tech_name = "admin-station-capacity-" .. level
     assert_true(technologies[tech_name] ~= nil, tech_name .. " should exist")
@@ -509,7 +509,7 @@ test("filing cabinet logistics upgrades grant character logistics bonuses", func
 end)
 
 test("bootstrap paperwork is gated behind both discovery chains", function()
-  assert_true(technologies["discovery-redundant-rubble"].icon == "__administratorio__/graphics/technology/redundant-rubble.png",
+  assert_true(technologies["discovery-redundant-rubble"].icon == "__administratorio-2-1-fork__/graphics/technology/redundant-rubble.png",
     "geological inefficiency should use the redundant rubble technology icon")
   assert_true(technologies["discovery-redundant-rubble"].icon_size == 128,
     "geological inefficiency should use the 128px redundant rubble technology icon size")
@@ -715,7 +715,7 @@ test("enemy-size milestones unlock paired complaints and gate science", function
     assert_true(technologies[tech_name].icon_size == 64,
       tech_name .. " should use a flat normal-document icon")
   end
-  assert_true(technologies["work-order-duplication"].icon == "__administratorio__/graphics/technology/work-order-duplication-v3.png",
+  assert_true(technologies["work-order-duplication"].icon == "__administratorio-2-1-fork__/graphics/technology/work-order-duplication-v3.png",
     "work-order-duplication should use its dedicated technology icon")
   for _, recipe in ipairs({"filing-smog", "case-smog", "smog-final", "filing-hazmat", "case-hazmat", "hazmat-final"}) do
     assert_true(tech_unlocks_recipe(medium, recipe), medium .. " should unlock " .. recipe)

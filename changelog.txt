@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.8.6
+Date: 2026-12-09
+  Changes:
+    - Publish the Factorio 2.1 fork on the Mod Portal as "Administratorio 2.1 fork" (administratorio-2-1-fork), separate from the original Administratorio.
+---------------------------------------------------------------------------------------------------
 Version: 0.8.5
 Date: 2026-11-08
   Changes:

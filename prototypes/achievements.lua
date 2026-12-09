@@ -1,7 +1,7 @@
 -- ADMINISTRATORIO: ACHIEVEMENTS
 -- Thematic achievements rewarding progression milestones and bureaucratic absurdity.
 
-local icons = "__administratorio__/graphics/icons/"
+local icons = "__administratorio-2-1-fork__/graphics/icons/"
 local icon_layers = require("prototypes.shared.icon_layers")
 local building_icons = require("prototypes.shared.building_icons")
 local feature_flags = require("feature_flags")
@@ -184,7 +184,7 @@ data:extend({
     type = "build-entity-achievement",
     name = "propaganda-machine",
     to_build = "propaganda-distillery",
-    icon = "__administratorio__/graphics/entities/propaganda-distillery/base/fuel-refinery-icon.png",
+    icon = "__administratorio-2-1-fork__/graphics/entities/propaganda-distillery/base/fuel-refinery-icon.png",
     icon_size = 64,
     order = "d[industrial]-a",
     allowed_without_fight = true,
@@ -822,7 +822,7 @@ if feature_flags.space_age_enabled() then
       type = "build-entity-achievement",
       name = "middle-management",
       to_build = "personnel-routing-multisign",
-      icon = "__administratorio__/graphics/entities/personnel-routing/multisign-icon.png",
+      icon = "__administratorio-2-1-fork__/graphics/entities/personnel-routing/multisign-icon.png",
       icon_size = 64,
       order = "q[automation]-a",
       allowed_without_fight = true,

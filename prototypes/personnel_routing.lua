@@ -4,7 +4,7 @@ local R = require("prototypes.shared.personnel_routing")
 local personnel_colors = require("prototypes.shared.personnel_colors")
 local office_sprites = require("prototypes.shared.personnel_office_sprites")
 local shadow_sprites = require("prototypes.shared.personnel_shadow_sprites")
-local graphics = "__administratorio__/graphics/entities/personnel-routing/"
+local graphics = "__administratorio-2-1-fork__/graphics/entities/personnel-routing/"
 local function sprite(name)
   local body
   local multisign = name:find("^multisign%-")

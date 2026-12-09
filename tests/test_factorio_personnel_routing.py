@@ -10,8 +10,8 @@ from pathlib import Path
 from test_factorio_runtime_smoke import REPO_ROOT, SMOKE_MOD_NAME, prepare_profile
 
 SCENARIO_CONTROL = r'''
-local briefings = require("__administratorio__.prototypes.shared.manager_briefings").BRIEFINGS
-local couriers = require("__administratorio__.prototypes.shared.manager_couriers").COURIERS
+local briefings = require("__administratorio-2-1-fork__.prototypes.shared.manager_briefings").BRIEFINGS
+local couriers = require("__administratorio-2-1-fork__.prototypes.shared.manager_couriers").COURIERS
 local input, sign, output
 local roads = {}
 local surface

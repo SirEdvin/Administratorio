@@ -93,8 +93,8 @@ else error("Unknown tip scene "..tostring(s.kind)) end
 local function scene(kind)
   return {
     init='storage.administratorio_tip_scene={kind="'..kind..'"}\n'..init,
-    update_file="__administratorio__/prototypes/tips-and-tricks-simulation-update.lua",
-    mods=kind=="path" and {"administratorio","space-age"} or {"administratorio"},
+    update_file="__administratorio-2-1-fork__/prototypes/tips-and-tricks-simulation-update.lua",
+    mods=kind=="path" and {"administratorio-2-1-fork","space-age"} or {"administratorio-2-1-fork"},
     generate_map=true,
     init_update_count=120,
     length=3600,

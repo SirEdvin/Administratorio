@@ -49,7 +49,7 @@ data:extend({
   {
     type = "autoplace-control",
     name = "bullshit-ore",
-    icon = "__administratorio__/graphics/icons/bullshit-ore.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/bullshit-ore.png",
     icon_size = 64,
     richness = true,
     order = "b-a",
@@ -58,7 +58,7 @@ data:extend({
   {
     type = "autoplace-control",
     name = "politician-fluid",
-    icon = "__administratorio__/graphics/icons/politician-fluid.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/politician-fluid.png",
     icon_size = 64,
     richness = true,
     order = "b-b",
@@ -67,7 +67,7 @@ data:extend({
   {
     type = "autoplace-control",
     name = "redundant-rubble",
-    icon = "__administratorio__/graphics/icons/redundant-rubble.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/redundant-rubble.png",
     icon_size = 64,
     richness = true,
     order = "b-c",
@@ -82,7 +82,7 @@ if feature_flags.space_age_enabled() then
       name = "gleba_amber_sap_seep",
       planet = "gleba",
       localised_name = {"", "[entity=amber-sap-seep] ", {"entity-name.amber-sap-seep"}},
-      icon = "__administratorio__/graphics/icons/amber-sap.png",
+      icon = "__administratorio-2-1-fork__/graphics/icons/amber-sap.png",
       icon_size = 64,
       richness = true,
       order = "d-a",
@@ -93,7 +93,7 @@ if feature_flags.space_age_enabled() then
       name = "vulcanus_verdigris_crust",
       planet = "vulcanus",
       localised_name = {"", "[entity=verdigris-crust] ", {"entity-name.verdigris-crust"}},
-      icons = {{icon = "__administratorio__/graphics/icons/bullshit-ore.png", icon_size = 64, tint = {r=0.25, g=0.9, b=0.75, a=1}}},
+      icons = {{icon = "__administratorio-2-1-fork__/graphics/icons/bullshit-ore.png", icon_size = 64, tint = {r=0.25, g=0.9, b=0.75, a=1}}},
       richness = true,
       order = "c-a",
       category = "resource"
@@ -150,8 +150,8 @@ data:extend({{
   name = "administratorio-station-overview",
   action = "lua",
   toggleable = true,
-  icons = {{icon = "__administratorio__/graphics/icons/admin-desk.png", icon_size = 64, scale = 0.5}},
-  small_icons = {{icon = "__administratorio__/graphics/icons/admin-desk.png", icon_size = 64, scale = 0.375}},
+  icons = {{icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png", icon_size = 64, scale = 0.5}},
+  small_icons = {{icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png", icon_size = 64, scale = 0.375}},
   order = "b[administratorio]-a[station-overview]",
 }, {
   type = "custom-input",

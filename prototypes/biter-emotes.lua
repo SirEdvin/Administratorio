@@ -12,7 +12,7 @@ for _, name in ipairs(names) do
   sprites[#sprites + 1] = {
     type = "sprite",
     name = "administratorio-biter-emote-" .. name,
-    filename = "__administratorio__/graphics/emotes/" .. name .. ".png",
+    filename = "__administratorio-2-1-fork__/graphics/emotes/" .. name .. ".png",
     width = 64,
     height = 64,
   }

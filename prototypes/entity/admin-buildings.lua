@@ -19,10 +19,10 @@ local gameplay_facts = require("prototypes.shared.gameplay_facts")
 local managed_biter_pathing = require("prototypes.shared.managed_biter_pathing")
 local working_hours_enabled = feature_flags.working_hours_enabled()
 local space_age_enabled = feature_flags.space_age_enabled()
-local entity_graphics = "__administratorio__/graphics/entities/"
+local entity_graphics = "__administratorio-2-1-fork__/graphics/entities/"
 local scrubber_graphics = entity_graphics .. "scrubber/"
-local sound_path = "__administratorio__/sound/buildings/"
-local biter_building_icons = "__administratorio__/graphics/icons/"
+local sound_path = "__administratorio-2-1-fork__/sound/buildings/"
+local biter_building_icons = "__administratorio-2-1-fork__/graphics/icons/"
 local ADMIN_STATION_COLLISION_LAYER = "administratorio_station_footprint"
 local WORKER_OBSTACLE_COLLISION_LAYER = "administratorio_worker_obstacle"
 local OFFICE_DESK_SPEED = working_hours_enabled and 1.0 or 0.75
@@ -167,7 +167,7 @@ local ADMIN_STATION_PLACEABLE_BY = {
 local admin_station_base = {
   type = "container",
   name = "admin-station",
-  icon = "__administratorio__/graphics/icons/admin-desk.png",
+  icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png",
   icon_size = 64,
   flags = {"placeable-neutral", "player-creation"},
   minable = {mining_time = 0.5, result = "admin-station"},
@@ -224,7 +224,7 @@ end
 local admin_station = make_admin_station("admin-station")
 local capture_bureau = table.deepcopy(data.raw["furnace"]["electric-furnace"] or data.raw["assembling-machine"]["assembling-machine-2"])
 capture_bureau.name = "capture-bureau"
-capture_bureau.icon = "__administratorio__/graphics/icons/admin-desk.png"
+capture_bureau.icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png"
 capture_bureau.icon_size = 64
 capture_bureau.minable = {mining_time = 0.5, result = "capture-bureau"}
 capture_bureau.placeable_by = placeable_by_item("capture-bureau")
@@ -768,7 +768,7 @@ greenhouse.energy_source = {
   emissions_per_minute = { pollution = -2 },
 }
 greenhouse.working_sound = {
-  sound = { filename = "__administratorio__/sound/buildings/greenhouse.ogg", volume = 0.75 },
+  sound = { filename = "__administratorio-2-1-fork__/sound/buildings/greenhouse.ogg", volume = 0.75 },
   idle_sound = { filename = "__base__/sound/idle1.ogg" }
 }
 if space_age_enabled then
@@ -922,7 +922,7 @@ union_hq.working_sound = {
 local admin_station_corner_blocker = {
   type = "simple-entity",
   name = "admin-station-corner-blocker",
-  icon = "__administratorio__/graphics/icons/admin-desk.png",
+  icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png",
   icon_size = 64,
   flags = {"not-on-map", "not-blueprintable", "not-deconstructable", "placeable-off-grid"},
   max_health = 1,
@@ -946,7 +946,7 @@ local admin_station_corner_blocker = {
 local admin_station_combinator = {
   type = "constant-combinator",
   name = "admin-station-combinator",
-  icon = "__administratorio__/graphics/icons/admin-desk.png",
+  icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png",
   icon_size = 64,
   flags = {"not-on-map", "not-blueprintable", "not-deconstructable", "placeable-off-grid"},
   collision_mask = {layers = {}},
@@ -1247,7 +1247,7 @@ local function make_passenger_platform(name, placement_preview)
   source.name = placement_preview and name .. "-placement-preview" or name
   source.localised_name = {"entity-name." .. name}
   source.localised_description = {"entity-description." .. name}
-  source.icon = "__administratorio__/graphics/icons/" .. name .. ".png"
+  source.icon = "__administratorio-2-1-fork__/graphics/icons/" .. name .. ".png"
   source.icon_size = 64
   source.icons = nil
   if placement_preview then
@@ -1316,7 +1316,7 @@ else
 end
 hired_biter_supply_chest.name = "hired-biter-supply-chest"
 hired_biter_supply_chest.localised_name = {"entity-name.hired-biter-supply-chest"}
-hired_biter_supply_chest.icon = "__administratorio__/graphics/icons/eviction-notice.png"
+hired_biter_supply_chest.icon = "__administratorio-2-1-fork__/graphics/icons/eviction-notice.png"
 hired_biter_supply_chest.icon_size = 64
 hired_biter_supply_chest.flags = {"not-on-map", "not-deconstructable", "not-blueprintable", "not-upgradable", "placeable-off-grid"}
 hired_biter_supply_chest.minable = nil
@@ -1355,7 +1355,7 @@ local function make_paperwork_logistic_chest(name, mode, tint)
   chest.icon = nil
   chest.icons = {
     {icon = "__base__/graphics/icons/wooden-chest.png", icon_size = 64, tint = tint},
-    {icon = "__administratorio__/graphics/icons/paper.png", icon_size = 64, scale = 0.34, shift = {8, 8}},
+    {icon = "__administratorio-2-1-fork__/graphics/icons/paper.png", icon_size = 64, scale = 0.34, shift = {8, 8}},
   }
   chest.flags = {"placeable-neutral", "player-creation"}
   chest.minable = {mining_time = 0.2, result = name}

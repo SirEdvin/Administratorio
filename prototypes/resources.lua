@@ -12,7 +12,7 @@ local planets = space_age_enabled and require("prototypes.shared.space_age_plane
 data:extend({
   {
     type = "resource", name = "bullshit-ore",
-    icon = "__administratorio__/graphics/icons/bullshit-ore.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/bullshit-ore.png", icon_size = 64,
     flags = {"placeable-neutral"}, order="a-b-a",
     tree_removal_probability = 0.7, tree_removal_max_distance = 32 * 32,
     minable = {mining_particle = "stone-particle", mining_time = 1, result = "bullshit-ore"},
@@ -31,7 +31,7 @@ data:extend({
     stage_counts = {15000, 8000, 2400, 800, 400, 150, 80, 20},
     stages = {
       sheet = {
-        filename = "__administratorio__/graphics/entities/bullshit-ore/rare-metal-ore.png",
+        filename = "__administratorio-2-1-fork__/graphics/entities/bullshit-ore/rare-metal-ore.png",
         priority = "extra-high",
         width = 128, height = 128,
         frame_count = 8, variation_count = 8,
@@ -42,7 +42,7 @@ data:extend({
   },
   {
     type = "resource", name = "politician-fluid",
-    icon = "__administratorio__/graphics/icons/politician-fluid.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/politician-fluid.png", icon_size = 64,
     flags = {"placeable-neutral"}, category = "basic-fluid", order="a-b-b",
     infinite = true, highlight = true,
     minimum = 60000, normal = 300000,
@@ -77,7 +77,7 @@ data:extend({
   },
   {
     type = "resource", name = "redundant-rubble",
-    icon = "__administratorio__/graphics/icons/redundant-rubble.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/redundant-rubble.png", icon_size = 64,
     flags = {"placeable-neutral"}, order="a-b-c",
     tree_removal_probability = 1.0, tree_removal_max_distance = 32 * 32,
     minable = {mining_particle = "stone-particle", mining_time = 1.5, result = "redundant-rubble"},
@@ -112,7 +112,7 @@ if space_age_enabled then
   data:extend({
     planets.apply_planet_surface_conditions({
       type = "resource", name = "amber-sap-seep",
-      icon = "__administratorio__/graphics/icons/amber-sap.png", icon_size = 64,
+      icon = "__administratorio-2-1-fork__/graphics/icons/amber-sap.png", icon_size = 64,
       flags = {"placeable-neutral"}, category = "basic-fluid", order = "a-b-d",
       infinite = true, highlight = true,
       minimum = 60000, normal = 300000,
@@ -158,7 +158,7 @@ if space_age_enabled then
     planets.apply_planet_surface_conditions({
       type = "resource", name = "verdigris-crust",
       icons = {
-        {icon = "__administratorio__/graphics/icons/bullshit-ore.png", icon_size = 64, tint = {r = 0.25, g = 0.9, b = 0.75, a = 1}},
+        {icon = "__administratorio-2-1-fork__/graphics/icons/bullshit-ore.png", icon_size = 64, tint = {r = 0.25, g = 0.9, b = 0.75, a = 1}},
       },
       flags = {"placeable-neutral"}, order="a-b-d",
       tree_removal_probability = 0.5, tree_removal_max_distance = 32 * 32,
@@ -179,7 +179,7 @@ if space_age_enabled then
       stage_counts = {12000, 6000, 1800, 600, 240, 100, 50, 12},
       stages = {
         sheet = {
-          filename = "__administratorio__/graphics/entities/bullshit-ore/rare-metal-ore.png",
+          filename = "__administratorio-2-1-fork__/graphics/entities/bullshit-ore/rare-metal-ore.png",
           priority = "extra-high",
           width = 128, height = 128,
           frame_count = 8, variation_count = 8,

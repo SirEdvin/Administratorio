@@ -182,7 +182,7 @@ def run_case(factorio: str, archive: Path, *, space_age: bool, quality: bool, fl
         root = Path(temp)
         mods = root / "mods"
         mods.mkdir()
-        (mods / "administratorio").symlink_to(REPO_ROOT, target_is_directory=True)
+        (mods / "administratorio-2-1-fork").symlink_to(REPO_ROOT, target_is_directory=True)
         # Benchmark saves have no players. Let the unchanged Milestones
         # tracker initialize the player force in this disposable test copy.
         # Production counts, presets and notifications remain upstream code.
@@ -208,7 +208,7 @@ def run_case(factorio: str, archive: Path, *, space_age: bool, quality: bool, fl
         probe.mkdir()
         (probe / "info.json").write_text(json.dumps({
             "name": "milestones-qa", "version": "1.0.0", "title": "Milestones QA", "author": "QA",
-            "factorio_version": "2.1", "dependencies": ["administratorio", "Milestones"],
+            "factorio_version": "2.1", "dependencies": ["administratorio-2-1-fork", "Milestones"],
         }))
         (probe / "data-final-fixes.lua").write_text("""
 local count = 0
@@ -221,7 +221,7 @@ end
 assert(count > 100, "regulated recipes were not generated")
 """)
         (probe / "control.lua").write_text(PROBE)
-        enabled = {"base": True, "administratorio": True, "Milestones": True, "milestones-qa": True,
+        enabled = {"base": True, "administratorio-2-1-fork": True, "Milestones": True, "milestones-qa": True,
                    "space-age": space_age, "quality": quality, "elevated-rails": space_age}
         if flib:
             enabled["flib"] = True

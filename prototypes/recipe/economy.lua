@@ -70,7 +70,7 @@ if not space_age_enabled then
     },
     {
       type = "recipe", name = "slush-fund-production", categories = {"propaganda-distillery"}, enabled = false,
-      icon = "__administratorio__/graphics/icons/slush-fund.png", icon_size = 64,
+      icon = "__administratorio-2-1-fork__/graphics/icons/slush-fund.png", icon_size = 64,
       subgroup = "admin-fluid-economy", order = "d-g",
       ingredients = {{type="item", name="treasury-bond", amount=1}, {type="fluid", name="lie", amount=50}},
       results = {{type="fluid", name="slush-fund", amount=500}},
@@ -91,7 +91,7 @@ data:extend({
   { type = "recipe", name = "crappy-report-production",  categories = {"bureaucracy-registration"}, enabled = false, subgroup = "admin-data-economy", order = "c-b", ingredients = {{type="item", name="dubious-data", amount=5}, {type="item", name="paper", amount=2}},                            results = {{type="item", name="crappy-report", amount=1}},     energy_required = 5 },
   {
     type = "recipe", name = "politician-fluid-refining", categories = {"propaganda-distillery"}, enabled = false,
-    icon = "__administratorio__/graphics/icons/lie.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/lie.png", icon_size = 64,
     subgroup = "admin-fluid-economy", order = "d-a",
     ingredients = {{type="fluid", name="politician-fluid", amount=100}},
     results = {{type="fluid", name="lie", amount=50}},
@@ -130,7 +130,7 @@ data:extend({
   {
     type = "recipe", name = "office-drama-recycling", categories = {"watercooler-gossip"}, enabled = false,
     auto_recycle = false,
-    icon = "__administratorio__/graphics/icons/watercooler-gossip.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/watercooler-gossip.png", icon_size = 64,
     subgroup = "admin-gossip-economy", order = "h-e",
     ingredients = {{type="item", name="office-drama", amount=3}, {type="fluid", name="liquid-coffee", amount=25}},
     results = {
@@ -146,7 +146,7 @@ data:extend({
   {
     type = "recipe", name = "osha-violation-recycling", categories = {"union-negotiation"}, enabled = false,
     auto_recycle = false,
-    icon = "__administratorio__/graphics/icons/osha-violation.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/osha-violation.png", icon_size = 64,
     subgroup = "admin-fluid-economy", order = "d-f",
     ingredients = {{type="item", name="osha-violation", amount=5}, {type="fluid", name="liquid-coffee", amount=50}},
     results = {

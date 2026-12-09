@@ -3,7 +3,7 @@ package.path = root .. "?.lua;" .. package.path
 
 local interfaces = {}
 remote = {add_interface = function(name, interface) interfaces[name] = interface end}
-script = {active_mods = {administratorio = "0.8.2"}}
+script = {active_mods = {["administratorio-2-1-fork"] = "0.8.2"}}
 local integration = require("compat.milestones.runtime")
 assert(next(interfaces) == nil, "no interface needed without Milestones")
 script.active_mods.Milestones = "1.5.2"
@@ -27,7 +27,7 @@ end
 
 local presets = integration.presets()
 local base = assert(presets.Administratorio)
-assert(#base.required_mods == 1 and base.required_mods[1] == "administratorio")
+assert(#base.required_mods == 1 and base.required_mods[1] == "administratorio-2-1-fork")
 assert(find(base, "item", "solar-panel"))
 assert(find(base, "fluid", "petroleum-gas"))
 assert(find(base, "item_consumption", "resolved-landscape"), "cases track closure, not just production")

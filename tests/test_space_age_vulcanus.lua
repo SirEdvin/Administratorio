@@ -156,7 +156,7 @@ data = {
       ["formation-center"] = {
         type = "assembling-machine",
         name = "formation-center",
-        icon = "__administratorio__/graphics/icons/formation-center.png",
+        icon = "__administratorio-2-1-fork__/graphics/icons/formation-center.png",
         icon_size = 64,
         minable = {result = "formation-center"},
         placeable_by = {{item = "formation-center", count = 1}},
@@ -168,7 +168,7 @@ data = {
         graphics_set = {
           animation = {
             layers = {{
-              filename = "__administratorio__/graphics/entities/formation-center/formation-center.png",
+              filename = "__administratorio-2-1-fork__/graphics/entities/formation-center/formation-center.png",
               width = 480,
               height = 435,
               scale = 1 / 3,
@@ -371,7 +371,7 @@ test("orbital employment catapult deploys powered voluntary space miners", funct
       "VESM projectiles must not carry quality-scalable impact damage")
   end
   assert_eq(projectile.animation.filename,
-    "__administratorio__/graphics/entities/orbital-astronaut/run.png")
+    "__administratorio-2-1-fork__/graphics/entities/orbital-astronaut/run.png")
   assert_eq(projectile.animation.frame_count, 16)
   assert_eq(projectile.animation.direction_count, 16)
   assert_eq(projectile.animation.scale, 0.48,
@@ -379,7 +379,7 @@ test("orbital employment catapult deploys powered voluntary space miners", funct
 
   local attack = assert(data.raw.animation["orbital-manager-attack"])
   assert_eq(attack.filename,
-    "__administratorio__/graphics/entities/orbital-astronaut/attack.png")
+    "__administratorio-2-1-fork__/graphics/entities/orbital-astronaut/attack.png")
   assert_eq(attack.frame_count, 11)
   assert_eq(attack.animation_speed, 1,
     "runtime render objects should own each manager's animation clock")
@@ -551,10 +551,10 @@ end)
 
 test("formation center supports coffee-fed batch meetings", function()
   local center = assert(data.raw["assembling-machine"]["formation-center"])
-  assert_eq(center.icon, "__administratorio__/graphics/icons/formation-center.png",
+  assert_eq(center.icon, "__administratorio-2-1-fork__/graphics/icons/formation-center.png",
     "Space Age should keep the custom formation center icon")
   assert_eq(center.graphics_set.animation.layers[1].filename,
-    "__administratorio__/graphics/entities/formation-center/formation-center.png",
+    "__administratorio-2-1-fork__/graphics/entities/formation-center/formation-center.png",
     "Space Age should keep the custom formation center sprite")
   assert_eq(center.crafting_speed, 1.5)
   assert_eq(center.result_inventory_size, 4,

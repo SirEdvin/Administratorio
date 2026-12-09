@@ -5,7 +5,7 @@ package.path=root.."?.lua;"..root.."?/init.lua;"..package.path
 local simulations=require("prototypes.tips-and-tricks-simulations")
 local unique={}
 for _,scene in pairs(simulations) do
-  assert(scene.mods[1]=="administratorio","production control scripts must run")
+  assert(scene.mods[1]=="administratorio-2-1-fork","production control scripts must run")
   assert(load(scene.init),"scene init must compile")
   unique[scene.init]=true
 end

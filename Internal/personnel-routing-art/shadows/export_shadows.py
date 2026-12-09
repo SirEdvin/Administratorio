@@ -54,7 +54,7 @@ for row, (group, names) in enumerate(GROUPS.items()):
         filename = name+'-shadow.png'
         sprite.save(OUTPUT / filename, optimize=True)
         entries[name] = {
-            'filename': '__administratorio__/graphics/entities/personnel-routing/'+filename,
+            'filename': '__administratorio-2-1-fork__/graphics/entities/personnel-routing/'+filename,
             'width': sprite.width, 'height': sprite.height, 'scale': 0.5,
             'shift': [(crop[0]+sprite.width/2-ORIGIN[0])/64,
                       (crop[1]+sprite.height/2-ORIGIN[1])/64],

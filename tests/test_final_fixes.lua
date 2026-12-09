@@ -549,7 +549,7 @@ data.raw.item["chromatic-printer"] = {
   stack_size = 50,
   subgroup = "admin-printers",
   place_result = "chromatic-printer",
-  icon = "__administratorio__/graphics/icons/steel-forge-icon.png",
+  icon = "__administratorio-2-1-fork__/graphics/icons/steel-forge-icon.png",
   icon_size = 64,
 }
 data.raw["space-platform-starter-pack"]["space-platform-starter-pack"] = {
@@ -2247,7 +2247,7 @@ end)
 
 test("space platform buildings use the orbital permit as their only paperwork", function()
   local permit_name = "orbital-infrastructure-permit"
-  local permit_icon = "__administratorio__/graphics/icons/orbital-infrastructure-permit.png"
+  local permit_icon = "__administratorio-2-1-fork__/graphics/icons/orbital-infrastructure-permit.png"
 
   for _, recipe_name in ipairs({"cargo-bay", "asteroid-collector", "crusher", "thruster"}) do
     local saw_recipe = false
@@ -2973,7 +2973,7 @@ test("admin building regulated recipes batch and show overlays", function()
   assert_eq(get_result_amount(printer, "printer-t1"), 2, "printer-t1-regulated should use the 2x production-building default")
   assert_true(has_icon_layer(printer, "__base__/graphics/icons/signal/signal_2.png"),
     "printer-t1-regulated should show the 2x overlay")
-  assert_true(not has_icon_layer(printer, "__administratorio__/graphics/icons/provisional-work-order.png"),
+  assert_true(not has_icon_layer(printer, "__administratorio-2-1-fork__/graphics/icons/provisional-work-order.png"),
     "printer-t1-regulated should not display its paperwork ingredient as an icon overlay")
 
   local pipe = get_recipe("pneumatic-pipe-regulated")

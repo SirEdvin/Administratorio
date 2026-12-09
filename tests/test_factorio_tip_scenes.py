@@ -74,9 +74,9 @@ def main():
     root=args.keep_profile or Path(temporary.name)
     root.mkdir(parents=True,exist_ok=True)
     mods=root/"mods";mods.mkdir()
-    (mods/"administratorio").symlink_to(REPO_ROOT,target_is_directory=True)
+    (mods/"administratorio-2-1-fork").symlink_to(REPO_ROOT,target_is_directory=True)
     probe=mods/"tip-scene-probe";probe.mkdir()
-    (probe/"info.json").write_text(json.dumps({"name":"tip-scene-probe","version":"1.0.0", "title":"Native tip scene validation","author":"QA","factorio_version":"2.1","dependencies":["administratorio","space-age"]}))
+    (probe/"info.json").write_text(json.dumps({"name":"tip-scene-probe","version":"1.0.0", "title":"Native tip scene validation","author":"QA","factorio_version":"2.1","dependencies":["administratorio-2-1-fork","space-age"]}))
     if args.keep_profile:
         # Unlock tips only in the disposable preview profile, never the mod.
         (probe/"data-final-fixes.lua").write_text('''
@@ -84,7 +84,7 @@ for name,tip in pairs(data.raw["tips-and-tricks-item"]) do
  if name:find("^administratorio%-") then tip.starting_status="unlocked";tip.trigger=nil end
 end
 ''')
-    (mods/"mod-list.json").write_text(json.dumps({"mods":[{"name":name,"enabled":True} for name in ("base","quality","elevated-rails","space-age","administratorio","tip-scene-probe")]}))
+    (mods/"mod-list.json").write_text(json.dumps({"mods":[{"name":name,"enabled":True} for name in ("base","quality","elevated-rails","space-age","administratorio-2-1-fork","tip-scene-probe")]}))
     (root/"config.ini").write_text(f"[path]\nread-data=__PATH__executable__/../../data\nwrite-data={root}\n")
     scenes=[]
     for index,name in enumerate(("pneumatic-transport","passenger-boarding","personnel-routing"),1):

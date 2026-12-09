@@ -1,4 +1,4 @@
-local item_icons = "__administratorio__/graphics/icons/"
+local item_icons = "__administratorio-2-1-fork__/graphics/icons/"
 local manager_briefings = require("prototypes.shared.manager_briefings")
 local manager_couriers = require("prototypes.shared.manager_couriers")
 local building_icons = require("prototypes.shared.building_icons")

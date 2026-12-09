@@ -98,7 +98,7 @@ local items = {
   ["formation-center"] = {
     type = "item",
     name = "formation-center",
-    icon = "__administratorio__/graphics/icons/formation-center.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/formation-center.png",
     icon_size = 64,
     subgroup = "admin-biter-buildings",
     order = "d",
@@ -700,7 +700,7 @@ end)
 
 test("space age keeps the formation center item icon", function()
   assert_eq(items["formation-center"].icon,
-    "__administratorio__/graphics/icons/formation-center.png",
+    "__administratorio-2-1-fork__/graphics/icons/formation-center.png",
     "Space Age should not replace the custom formation center icon")
 end)
 
@@ -830,7 +830,7 @@ test("vacuum infrastructure uses one dedicated orbital permit", function()
   local worker = technologies["worker-formation"]
   local platform = technologies["space-platform"]
   local permit_name = "orbital-infrastructure-permit"
-  local permit_icon = "__administratorio__/graphics/icons/orbital-infrastructure-permit.png"
+  local permit_icon = "__administratorio-2-1-fork__/graphics/icons/orbital-infrastructure-permit.png"
   local permit_recipe = assert(recipes[permit_name], "orbital infrastructure permit recipe missing")
 
   assert_true(items[permit_name] ~= nil, "orbital infrastructure permit item missing")
@@ -908,9 +908,9 @@ test("planetary inks are owned by their own pre-science bootstrap technologies",
   local cyan_ink = technologies["cyan-ink-production"]
   local fulgora = technologies["fulgora-salvage-administration"]
   assert_true(chromatic ~= nil, "chromatic-printing missing")
-  assert_eq(cyan_ink.icon, "__administratorio__/graphics/icons/blank-cyan-form.png",
+  assert_eq(cyan_ink.icon, "__administratorio-2-1-fork__/graphics/icons/blank-cyan-form.png",
     "Vulcanus cyan administration should use a cyan paperwork icon")
-  assert_eq(fulgora.icon, "__administratorio__/graphics/icons/blank-magenta-form.png",
+  assert_eq(fulgora.icon, "__administratorio-2-1-fork__/graphics/icons/blank-magenta-form.png",
     "Fulgora magenta administration should use a magenta paperwork icon")
   for _, recipe_name in ipairs({
     "chromatic-printer",
@@ -1591,9 +1591,9 @@ test("gleba separates yellow administration from conciliation operations", funct
   local gleba = technologies["gleba-conciliation"]
   assert_true(yellow ~= nil, "gleba-yellow-administration missing")
   assert_true(gleba ~= nil, "gleba-conciliation missing")
-  assert_eq(yellow.icon, "__administratorio__/graphics/icons/blank-yellow-form.png",
+  assert_eq(yellow.icon, "__administratorio-2-1-fork__/graphics/icons/blank-yellow-form.png",
     "Gleba yellow administration should use a yellow paperwork icon")
-  assert_eq(gleba.icon, "__administratorio__/graphics/icons/conciliation-order.png",
+  assert_eq(gleba.icon, "__administratorio-2-1-fork__/graphics/icons/conciliation-order.png",
     "Gleba conciliation should use a conciliation paperwork icon")
   for _, recipe_name in ipairs({
     "yellow-ink-production",

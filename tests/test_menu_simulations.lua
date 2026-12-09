@@ -79,8 +79,8 @@ assert(game.simulation.camera_position[1] == -6.5 and game.simulation.camera_pos
 game = run_init(base.administratorio_biter_station, {'factorio-logo-11tiles'}, available)
 assert(game.simulation.camera_position[1] == -4.1484375 and game.simulation.camera_position[2] == 25.26953125)
 local vessel = scenes(true).administratorio_vessel
-assert(vessel.save == '__administratorio__/menu-simulations/space-age/vessel.zip')
-assert(vessel.mods[1] == 'administratorio' and vessel.mods[2] == 'space-age')
+assert(vessel.save == '__administratorio-2-1-fork__/menu-simulations/space-age/vessel.zip')
+assert(vessel.mods[1] == 'administratorio-2-1-fork' and vessel.mods[2] == 'space-age')
 game = run_init(vessel, {}, available, false, 'platform-1')
 assert(game.simulation.camera_position[1] == 0.5 and game.simulation.camera_position[2] == -15.25)
 print('Menu simulation logo initialization: PASS')

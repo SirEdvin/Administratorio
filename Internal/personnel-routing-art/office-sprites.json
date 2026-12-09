@@ -1,6 +1,6 @@
 {
   "input-north": {
-    "filename": "__administratorio__/graphics/entities/personnel-routing/input-north.png",
+    "filename": "__administratorio-2-1-fork__/graphics/entities/personnel-routing/input-north.png",
     "width": 152,
     "height": 161,
     "scale": 0.5,
@@ -10,7 +10,7 @@
     ]
   },
   "input-east": {
-    "filename": "__administratorio__/graphics/entities/personnel-routing/input-east.png",
+    "filename": "__administratorio-2-1-fork__/graphics/entities/personnel-routing/input-east.png",
     "width": 152,
     "height": 148,
     "scale": 0.5,
@@ -20,7 +20,7 @@
     ]
   },
   "input-south": {
-    "filename": "__administratorio__/graphics/entities/personnel-routing/input-south.png",
+    "filename": "__administratorio-2-1-fork__/graphics/entities/personnel-routing/input-south.png",
     "width": 152,
     "height": 149,
     "scale": 0.5,
@@ -30,7 +30,7 @@
     ]
   },
   "input-west": {
-    "filename": "__administratorio__/graphics/entities/personnel-routing/input-west.png",
+    "filename": "__administratorio-2-1-fork__/graphics/entities/personnel-routing/input-west.png",
     "width": 152,
     "height": 147,
     "scale": 0.5,
@@ -40,7 +40,7 @@
     ]
   },
   "output": {
-    "filename": "__administratorio__/graphics/entities/personnel-routing/output.png",
+    "filename": "__administratorio-2-1-fork__/graphics/entities/personnel-routing/output.png",
     "width": 152,
     "height": 148,
     "scale": 0.5,

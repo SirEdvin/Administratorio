@@ -7,7 +7,7 @@ data:extend({
     type = "recipe", name = "synthetic-paper-production", categories = {"chemistry"}, enabled = false,
     auto_recycle = false,
     icons = {
-      { icon = "__administratorio__/graphics/icons/paper.png", icon_size = 64 },
+      { icon = "__administratorio-2-1-fork__/graphics/icons/paper.png", icon_size = 64 },
       { icon = "__base__/graphics/icons/plastic-bar.png", icon_size = 64, scale = 0.35, shift = {8, 8} },
     },
     subgroup = "admin-paper-supplies", order = "a1",

@@ -34,9 +34,13 @@ Run the fast Lua and Python checks after every change:
 ./tests/run-tests.sh --repo-root .
 ```
 
-Before release, provide a Factorio 2.0 binary to add the real prototype dump,
+The suite needs Lua 5.2 (`lua` and `luac`) on `PATH`.
+
+Before release, provide a Factorio 2.1 binary to add the real prototype dump,
 planet-escape analysis, supported-configuration matrix, and control-stage runtime
-scenario:
+scenario. Use the full Space Age client (under `xvfb-run` when there is no
+display): the multisign GUI test needs client-only options that the headless
+build rejects.
 
 ```sh
 ./tests/run-tests.sh --repo-root . \

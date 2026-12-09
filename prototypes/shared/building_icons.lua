@@ -1,6 +1,6 @@
 local M = {}
 
-local item_icons = "__administratorio__/graphics/icons/"
+local item_icons = "__administratorio-2-1-fork__/graphics/icons/"
 
 function M.field_office()
   return {

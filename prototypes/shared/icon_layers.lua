@@ -1,6 +1,6 @@
 -- Layered icons: vanilla circuit signal + complaint ticket strip.
 
-local item_icons = "__administratorio__/graphics/icons/"
+local item_icons = "__administratorio-2-1-fork__/graphics/icons/"
 local signal_yellow = "__base__/graphics/icons/signal/signal_yellow.png"
 local signal_green = "__base__/graphics/icons/signal/signal_green.png"
 

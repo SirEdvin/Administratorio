@@ -2,7 +2,7 @@ local feature_flags = require("feature_flags")
 local building_icons = require("prototypes.shared.building_icons")
 local manager_briefings = require("prototypes.shared.manager_briefings")
 local working_hours_enabled = feature_flags.working_hours_enabled()
-local tech_icons = "__administratorio__/graphics/technology/"
+local tech_icons = "__administratorio-2-1-fork__/graphics/technology/"
 
 local function add_tech_unlock(technology_name, recipe_name)
   local technology = data.raw["technology"] and data.raw["technology"][technology_name]
@@ -58,7 +58,7 @@ data:extend({
   {
     type = "technology",
     name = "chromatic-printing",
-    icon = "__administratorio__/graphics/icons/space-age/chromatic-printer.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/chromatic-printer.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "chromatic-printer"},
@@ -87,7 +87,7 @@ data:extend({
   {
     type = "technology",
     name = "vulcanus-certification",
-    icon = "__administratorio__/graphics/icons/space-age/notary-office.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/notary-office.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "notary-office"},
@@ -106,7 +106,7 @@ data:extend({
   {
     type = "technology",
     name = "vulcanus-export-charters",
-    icon = "__administratorio__/graphics/icons/space-age/territorial-arbitration-post.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/territorial-arbitration-post.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "thermal-process-license"},
@@ -140,7 +140,7 @@ data:extend({
   {
     type = "technology",
     name = "cyan-ink-production",
-    icon = "__administratorio__/graphics/icons/blank-cyan-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/blank-cyan-form.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "cyan-slurry-production"},
@@ -165,7 +165,7 @@ data:extend({
   {
     type = "technology",
     name = "amber-sap-processing",
-    icon = "__administratorio__/graphics/icons/amber-sap.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/amber-sap.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "amber-sap-nonsense-seeding"},
@@ -191,7 +191,7 @@ data:extend({
   {
     type = "technology",
     name = "gleba-yellow-administration",
-    icon = "__administratorio__/graphics/icons/blank-yellow-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/blank-yellow-form.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "yellow-ink-production"},
@@ -212,7 +212,7 @@ data:extend({
   {
     type = "technology",
     name = "gleba-conciliation",
-    icon = "__administratorio__/graphics/icons/conciliation-order.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/conciliation-order.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "capture-bureau"},
@@ -249,7 +249,7 @@ data:extend({
   {
     type = "technology",
     name = "fulgora-salvage-administration",
-    icon = "__administratorio__/graphics/icons/blank-magenta-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/blank-magenta-form.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "charged-toner"},
@@ -279,7 +279,7 @@ data:extend({
   {
     type = "technology",
     name = "fulgora-digital-services",
-    icon = "__administratorio__/graphics/icons/space-age/digital-services-bureau.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/digital-services-bureau.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "digital-services-bureau"},
@@ -311,7 +311,7 @@ data:extend({
   {
     type = "technology",
     name = "cyan-yellow-bureaucracy",
-    icon = "__administratorio__/graphics/icons/cyan-yellow-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/cyan-yellow-form.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "capture-bureau-tourism"},
@@ -335,7 +335,7 @@ data:extend({
   {
     type = "technology",
     name = "cyan-magenta-bureaucracy",
-    icon = "__administratorio__/graphics/icons/cyan-magenta-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/cyan-magenta-form.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "cyan-magenta-form-production"},
@@ -357,7 +357,7 @@ data:extend({
   {
     type = "technology",
     name = "yellow-magenta-bureaucracy",
-    icon = "__administratorio__/graphics/icons/yellow-magenta-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/yellow-magenta-form.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "yellow-magenta-form-production"},
@@ -384,7 +384,7 @@ data:extend({
   {
     type = "technology",
     name = "aquilo-cryogenic-administration",
-    icon = "__administratorio__/graphics/icons/space-age/laser-printer.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/laser-printer.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "laser-printer"},
@@ -419,7 +419,7 @@ data:extend({
   {
     type = "technology",
     name = "interplanetary-tube-chromatic",
-    icon = "__administratorio__/graphics/entities/pneumatic/outtake-icon.png",
+    icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/outtake-icon.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "composite-chroma-ribbon-production"},
@@ -474,7 +474,7 @@ data:extend({
   {
     type = "technology",
     name = "worker-formation",
-    icon = "__administratorio__/graphics/entities/scrubber/base/scrubber-icon.png",
+    icon = "__administratorio-2-1-fork__/graphics/entities/scrubber/base/scrubber-icon.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "worker-biter-formation"},
@@ -556,7 +556,7 @@ data:extend({
   {
     type = "technology",
     name = "orbital-employment-infrastructure",
-    icon = "__administratorio__/graphics/icons/space-age/administrative-space-station.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/administrative-space-station.png",
     icon_size = 64,
     effects = {
       {type = "unlock-recipe", recipe = "administrative-space-station"},
@@ -585,7 +585,7 @@ data:extend({
   {
     type = "technology",
     name = "orbital-compliance-systems",
-    icon = "__administratorio__/graphics/icons/trajectory-compliance-array-v3.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/trajectory-compliance-array-v3.png",
     icon_size = 256,
     effects = {
       {type = "unlock-recipe", recipe = "trajectory-compliance-array"},
@@ -614,7 +614,7 @@ data:extend({
   {
     type = "technology",
     name = "trajectory-compliance-jurisdiction-2",
-    icon = "__administratorio__/graphics/icons/trajectory-compliance-array-v3.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/trajectory-compliance-array-v3.png",
     icon_size = 256,
     effects = {
       {type = "unlock-recipe", recipe = "senior-trajectory-compliance-array"},
@@ -641,7 +641,7 @@ data:extend({
   {
     type = "technology",
     name = "trajectory-compliance-jurisdiction-3",
-    icon = "__administratorio__/graphics/icons/trajectory-compliance-array-v3.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/trajectory-compliance-array-v3.png",
     icon_size = 256,
     effects = {
       {type = "unlock-recipe", recipe = "executive-trajectory-compliance-array"},
@@ -673,7 +673,7 @@ data:extend({
 local chromatic_resolution_technologies = {
   {
     name = "chromatic-landscape-resolution",
-    icon = "__administratorio__/graphics/icons/blank-cyan-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/blank-cyan-form.png",
     prerequisites = {"cyan-ink-production", "metallurgic-science-pack"},
     science_packs = {"metallurgic-science-pack"},
     count = 140,
@@ -681,7 +681,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-littering-resolution",
-    icon = "__administratorio__/graphics/icons/blank-yellow-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/blank-yellow-form.png",
     prerequisites = {"gleba-yellow-administration", "agricultural-science-pack"},
     science_packs = {"agricultural-science-pack"},
     count = 160,
@@ -689,7 +689,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-smog-resolution",
-    icon = "__administratorio__/graphics/icons/cyan-yellow-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/cyan-yellow-form.png",
     prerequisites = {"cyan-yellow-bureaucracy", "metallurgic-science-pack", "agricultural-science-pack"},
     science_packs = {"metallurgic-science-pack", "agricultural-science-pack"},
     count = 240,
@@ -697,7 +697,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-hazmat-resolution",
-    icon = "__administratorio__/graphics/icons/yellow-magenta-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/yellow-magenta-form.png",
     prerequisites = {"yellow-magenta-bureaucracy", "agricultural-science-pack", "electromagnetic-science-pack"},
     science_packs = {"agricultural-science-pack", "electromagnetic-science-pack"},
     count = 260,
@@ -705,7 +705,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-noise-resolution",
-    icon = "__administratorio__/graphics/icons/cyan-magenta-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/cyan-magenta-form.png",
     prerequisites = {"cyan-magenta-bureaucracy", "metallurgic-science-pack", "electromagnetic-science-pack"},
     science_packs = {"metallurgic-science-pack", "electromagnetic-science-pack"},
     count = 260,
@@ -713,7 +713,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-loitering-resolution",
-    icon = "__administratorio__/graphics/icons/yellow-magenta-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/yellow-magenta-form.png",
     prerequisites = {"yellow-magenta-bureaucracy", "agricultural-science-pack", "electromagnetic-science-pack"},
     science_packs = {"agricultural-science-pack", "electromagnetic-science-pack"},
     count = 280,
@@ -721,7 +721,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-unemployment-resolution",
-    icon = "__administratorio__/graphics/icons/trichromatic-permit.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/trichromatic-permit.png",
     prerequisites = {
       "interplanetary-tube-chromatic",
       "metallurgic-science-pack",
@@ -740,7 +740,7 @@ local chromatic_resolution_technologies = {
   },
   {
     name = "chromatic-vagrancy-resolution",
-    icon = "__administratorio__/graphics/icons/trichromatic-permit.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/trichromatic-permit.png",
     prerequisites = {
       "interplanetary-tube-chromatic",
       "metallurgic-science-pack",
@@ -841,7 +841,7 @@ for level, seconds in ipairs(trajectory_speed_seconds) do
   trajectory_speed_techs[#trajectory_speed_techs + 1] = {
     type = "technology",
     name = "trajectory-compliance-speed-" .. level,
-    icon = "__administratorio__/graphics/icons/trajectory-compliance-array-v3.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/trajectory-compliance-array-v3.png",
     icon_size = 256,
     effects = {
       {
@@ -903,7 +903,7 @@ for level, count in ipairs(orbital_employment_damage_counts) do
   orbital_employment_damage_techs[#orbital_employment_damage_techs + 1] = {
     type = "technology",
     name = "orbital-employment-damage-" .. level,
-    icon = "__administratorio__/graphics/icons/orbital-employment-catapult-v3.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/orbital-employment-catapult-v3.png",
     icon_size = 256,
     effects = {
       {
@@ -963,7 +963,7 @@ for level, count in ipairs(orbital_employment_capacity_counts) do
   orbital_employment_capacity_techs[#orbital_employment_capacity_techs + 1] = {
     type = "technology",
     name = "orbital-employment-capacity-" .. level,
-    icon = "__administratorio__/graphics/icons/orbital-employment-catapult-v3.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/orbital-employment-catapult-v3.png",
     icon_size = 256,
     effects = {
       {
@@ -1106,7 +1106,7 @@ require("prototypes.technology.fulgora_archives")
 -- ============================================================
 local interplanetary_payloads = require("prototypes.shared.interplanetary_payloads")
 local trunk_tint = {r = 0.85, g = 0.75, b = 0.55, a = 1}
-local trunk_icon = "__administratorio__/graphics/entities/pneumatic/outtake-icon.png"
+local trunk_icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/outtake-icon.png"
 
 local function dispatch_unlocks(item_names)
   local effects = {}
@@ -1131,7 +1131,7 @@ data:extend({
   {
     type = "technology",
     name = "interplanetary-tube-network",
-    icon = "__administratorio__/graphics/icons/space-age/interplanetary-terminus.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/space-age/interplanetary-terminus.png",
     icon_size = 64,
     effects = base_trunk_effects,
     prerequisites = {"pneumatic-capacity-2", "cyan-yellow-bureaucracy"},
@@ -1316,7 +1316,7 @@ data:extend({
   {
     type = "technology",
     name = "aquilo-ai-inference",
-    icon = "__administratorio__/graphics/icons/ai-server.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/ai-server.png",
     icon_size = 64,
     effects = ai_inference_effects,
     prerequisites = {"aquilo-cryogenic-administration", "cryogenic-science-pack"},
@@ -1336,7 +1336,7 @@ data:extend({
   {
     type = "technology",
     name = "administratorium-slop-synthesis",
-    icon = "__administratorio__/graphics/icons/slop-refinery.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/slop-refinery.png",
     icon_size = 64,
     effects = slop_unlocks("advanced"),
     prerequisites = {"aquilo-ai-inference", "promethium-science-pack"},
@@ -1368,7 +1368,7 @@ if working_hours_enabled then
     {
       type = "technology",
       name = "unstaffed-operations",
-      icon = "__administratorio__/graphics/technology/unstaffed-operations-waiver.png",
+      icon = "__administratorio-2-1-fork__/graphics/technology/unstaffed-operations-waiver.png",
       icon_size = 64,
       effects = {
         {type = "unlock-recipe", recipe = "unstaffed-operations-waiver"},
@@ -1413,7 +1413,7 @@ data:extend({
   {
     type = "technology",
     name = "synthetic-personnel",
-    icon = "__administratorio__/graphics/icons/synthetic-personnel-bureau.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/synthetic-personnel-bureau.png",
     icon_size = 64,
     effects = synthetic_personnel_effects,
     prerequisites = {"aquilo-ai-inference", "promethium-science-pack", "quantum-processor"},
@@ -1502,7 +1502,7 @@ data:extend({
   {
     type = "technology",
     name = "involuntary-relocation",
-    icon = "__administratorio__/graphics/icons/relocation-cannon.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/relocation-cannon.png",
     icon_size = 64,
     effects = relocation_effects,
     prerequisites = {

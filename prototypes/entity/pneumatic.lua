@@ -172,7 +172,7 @@ end
 local tube_intake = {
   type = "furnace",
   name = "tube-intake",
-  icon = "__administratorio__/graphics/entities/pneumatic/intake-icon.png",
+  icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/intake-icon.png",
   icon_size = 64,
   flags = {"no-logistic-connection", "placeable-neutral", "placeable-player", "player-creation"},
   minable = {mining_time = 0.2, result = "tube-intake"},
@@ -201,7 +201,7 @@ local tube_intake = {
     {variation = 25, main_offset = util.by_pixel(10, -5), shadow_offset = util.by_pixel(0, 0), show_shadow = false},
   }),
   graphics_set = {
-    animation = tube_sprite("__administratorio__/graphics/entities/pneumatic/intake.png"),
+    animation = tube_sprite("__administratorio-2-1-fork__/graphics/entities/pneumatic/intake.png"),
   },
 }
 
@@ -209,7 +209,7 @@ local tube_intake = {
 local tube_outtake = {
   type = "container",
   name = "tube-outtake",
-  icon = "__administratorio__/graphics/entities/pneumatic/outtake-icon.png",
+  icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/outtake-icon.png",
   icon_size = 64,
   flags = {"placeable-neutral", "placeable-player", "player-creation"},
   minable = {mining_time = 0.2, result = "tube-outtake"},
@@ -225,7 +225,7 @@ local tube_outtake = {
   circuit_connector = universal_wire_connector(
     {variation = 25, main_offset = util.by_pixel(10, -5), shadow_offset = util.by_pixel(0, 0), show_shadow = false}
   ),
-  picture = tube_sprite("__administratorio__/graphics/entities/pneumatic/outtake.png"),
+  picture = tube_sprite("__administratorio-2-1-fork__/graphics/entities/pneumatic/outtake.png"),
 }
 
 -- Tube Pump: a scripted, one-way bridge between two separate pneumatic
@@ -305,7 +305,7 @@ end
 local tube_network_combinator = {
   type = "constant-combinator",
   name = "tube-network-combinator",
-  icon = "__administratorio__/graphics/entities/pneumatic/intake-icon.png",
+  icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/intake-icon.png",
   icon_size = 64,
   flags = {"not-on-map", "not-blueprintable", "not-deconstructable", "placeable-off-grid"},
   collision_mask = {layers = {}},

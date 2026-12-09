@@ -19,7 +19,7 @@
 local FIBRE_CONNECTION_CATEGORY = "optical-data"
 local FIBRE_MAX_EXTENT = 400
 
-local fibre_graphics = "__administratorio__/graphics/entities/third-party/optical-fibre/"
+local fibre_graphics = "__administratorio-2-1-fork__/graphics/entities/third-party/optical-fibre/"
 
 local function placeable_by_item(name)
   return {

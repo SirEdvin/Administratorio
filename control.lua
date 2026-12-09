@@ -632,9 +632,9 @@ local function version_at_least(version, target)
 end
 
 local function warn_about_pre_040_save(event)
-  local mod_change = event and event.mod_changes and event.mod_changes["administratorio"]
+  local mod_change = event and event.mod_changes and event.mod_changes["administratorio-2-1-fork"]
   if not mod_change or not mod_change.old_version then return end
-  local new_version = mod_change.new_version or (script.active_mods and script.active_mods["administratorio"])
+  local new_version = mod_change.new_version or (script.active_mods and script.active_mods["administratorio-2-1-fork"])
   if version_less_than(mod_change.old_version, "0.4.0") and version_at_least(new_version, "0.4.0") then
     game.print({"message.pre-040-save-warning", mod_change.old_version})
   end

@@ -37,7 +37,7 @@ for _, signal in ipairs({
   {name = "signal-train-passengers", icon = "__base__/graphics/icons/signal/signal_P.png", order = "z[admin]-pa"},
   {name = "signal-train-free-seats", icon = "__base__/graphics/icons/signal/signal_F.png", order = "z[admin]-pb"},
   {name = "signal-boarders-waiting", icon = "__base__/graphics/icons/signal/signal_Q.png", order = "z[admin]-pc"},
-  {name = "signal-passenger-outbreak", icon = "__administratorio__/graphics/icons/protest-cross.png", order = "z[admin]-pd"},
+  {name = "signal-passenger-outbreak", icon = "__administratorio-2-1-fork__/graphics/icons/protest-cross.png", order = "z[admin]-pd"},
   {name = "signal-boarding-enabled", icon = "__base__/graphics/icons/signal/signal_green.png", order = "z[admin]-pe"},
   {name = "signal-passenger-highest-frustration", icon = "__base__/graphics/icons/signal/signal_H.png", order = "z[admin]-pf"},
   {name = "signal-deboarding-closed", icon = "__base__/graphics/icons/signal/signal_red.png", order = "z[admin]-pg"},
@@ -50,7 +50,7 @@ end
 signals[#signals + 1] = {
   type = "virtual-signal",
   name = "signal-total-waiting",
-  icon = "__administratorio__/graphics/icons/admin-desk.png",
+  icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png",
   icon_size = 64,
   subgroup = "virtual-signal",
   order = "z[admin]-y",
@@ -58,7 +58,7 @@ signals[#signals + 1] = {
 signals[#signals + 1] = {
   type = "virtual-signal",
   name = "signal-protest-alert",
-  icon = "__administratorio__/graphics/icons/protest-cross.png",
+  icon = "__administratorio-2-1-fork__/graphics/icons/protest-cross.png",
   icon_size = 64,
   subgroup = "virtual-signal",
   order = "z[admin]-z",

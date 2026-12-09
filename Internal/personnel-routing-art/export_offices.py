@@ -38,7 +38,7 @@ for name, source in sources.items():
     sprite.save(path, optimize=True)
     # Bottom of the mechanical base sits on the south edge of the 2x2 tile.
     shift_y = 1 - (sprite.height/2 - PADDING)/64
-    entries[name] = {'filename': f'__administratorio__/graphics/entities/personnel-routing/{name}.png',
+    entries[name] = {'filename': f'__administratorio-2-1-fork__/graphics/entities/personnel-routing/{name}.png',
                      'width': sprite.width, 'height': sprite.height, 'scale': 0.5, 'shift': [0, shift_y]}
     alpha = sprite.getchannel('A')
     assert alpha.getextrema() == (0, 255)

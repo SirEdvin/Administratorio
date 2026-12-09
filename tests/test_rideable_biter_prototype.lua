@@ -95,7 +95,7 @@ test("mounted rideable biter combines generated rider art with the ordinary shad
   local mounted = assert(data.raw.car["rideable-biter-mounted"])
   assert_eq(#mounted.animation.layers, 2)
   assert_eq(mounted.animation.layers[1].filename,
-    "__administratorio__/graphics/entities/rideable-biter/run.png")
+    "__administratorio-2-1-fork__/graphics/entities/rideable-biter/run.png")
   assert_true(mounted.animation.layers[2].filename:find("__base__/graphics/entity/biter/biter%-run%-shadow") ~= nil)
   assert_true(mounted.animation.layers[2].draw_as_shadow)
   assert_true(mounted.hidden_in_factoriopedia)

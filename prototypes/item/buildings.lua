@@ -1,5 +1,5 @@
-local item_icons = "__administratorio__/graphics/icons/"
-local entity_graphics = "__administratorio__/graphics/entities/"
+local item_icons = "__administratorio-2-1-fork__/graphics/icons/"
+local entity_graphics = "__administratorio-2-1-fork__/graphics/entities/"
 local feature_flags = require("feature_flags")
 local building_icons = require("prototypes.shared.building_icons")
 local working_hours_enabled = feature_flags.working_hours_enabled()
@@ -16,8 +16,8 @@ data:extend({
   -- Infrastructure
   { type = "item", name = "pneumatic-pipe",            icons = {{icon = "__base__/graphics/icons/pipe.png", icon_size = 64, tint = {r=0.85, g=0.75, b=0.55, a=1}}},            subgroup = "admin-infrastructure", order = "d1", place_result = "pneumatic-pipe",            stack_size = 100 },
   { type = "item", name = "pneumatic-pipe-to-ground",  icons = {{icon = "__base__/graphics/icons/pipe-to-ground.png", icon_size = 64, tint = {r=0.85, g=0.75, b=0.55, a=1}}}, subgroup = "admin-infrastructure", order = "d2", place_result = "pneumatic-pipe-to-ground",  stack_size = 50 },
-  { type = "item", name = "tube-intake",                icon = "__administratorio__/graphics/entities/pneumatic/intake-icon.png",  icon_size = 64, subgroup = "admin-infrastructure", order = "e1", place_result = "tube-intake",                stack_size = 50 },
-  { type = "item", name = "tube-outtake",               icon = "__administratorio__/graphics/entities/pneumatic/outtake-icon.png", icon_size = 64, subgroup = "admin-infrastructure", order = "e2", place_result = "tube-outtake",               stack_size = 50 },
+  { type = "item", name = "tube-intake",                icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/intake-icon.png",  icon_size = 64, subgroup = "admin-infrastructure", order = "e1", place_result = "tube-intake",                stack_size = 50 },
+  { type = "item", name = "tube-outtake",               icon = "__administratorio-2-1-fork__/graphics/entities/pneumatic/outtake-icon.png", icon_size = 64, subgroup = "admin-infrastructure", order = "e2", place_result = "tube-outtake",               stack_size = 50 },
   { type = "item", name = "tube-pump",                  icons = {{icon = "__base__/graphics/icons/pump.png", icon_size = 64, tint = {r=0.85, g=0.75, b=0.55, a=1}}}, subgroup = "admin-infrastructure", order = "e3", place_result = "tube-pump",                  stack_size = 20 },
   -- Biter-operated logistics chests -> Biters tab, admin-biter-logistics (with biterport)
   { type = "item", name = "paperwork-provider-chest",   icons = {{icon = "__base__/graphics/icons/wooden-chest.png", icon_size = 64, tint = {r=1.0, g=0.48, b=0.42, a=1}}, {icon = item_icons .. "paper.png", icon_size = 64, scale = 0.34, shift = {8, 8}}}, subgroup = "admin-biter-logistics", order = "e", place_result = "paperwork-provider-chest", stack_size = 50 },
@@ -28,11 +28,11 @@ data:extend({
   { type = "item", name = "office-desk",               icon = item_icons .. "office-building.png",                              icon_size = 64,  subgroup = "admin-buildings", order = "a",  place_result = "office-desk",               stack_size = 50, localised_description = disabled_item_description("office-desk-no-working-hours") },
   { type = "item", name = "greenhouse",                icon = item_icons .. "greenhouse.png",                                   icon_size = 64,  subgroup = "admin-production", order = "a",  place_result = "greenhouse",                stack_size = 50 },
   { type = "item", name = "corporate-breakroom",       icon = item_icons .. "corporate-breakroom-v2.png",                       icon_size = 64,  subgroup = "admin-buildings", order = "d",  place_result = "corporate-breakroom",       stack_size = 20, localised_description = disabled_item_description("corporate-breakroom-no-working-hours") },
-  { type = "item", name = "union-headquarters",        icon = "__administratorio__/graphics/entities/union-hq/icon.png",            icon_size = 64,  subgroup = "admin-buildings", order = "f",  place_result = "union-headquarters",        stack_size = 10, localised_description = disabled_item_description("union-headquarters-no-working-hours") },
+  { type = "item", name = "union-headquarters",        icon = "__administratorio-2-1-fork__/graphics/entities/union-hq/icon.png",            icon_size = 64,  subgroup = "admin-buildings", order = "f",  place_result = "union-headquarters",        stack_size = 10, localised_description = disabled_item_description("union-headquarters-no-working-hours") },
   { type = "item", name = "propaganda-distillery",     icon = entity_graphics .. "propaganda-distillery/base/fuel-refinery-icon.png", icon_size = 64, subgroup = "admin-buildings", order = "g",  place_result = "propaganda-distillery",     stack_size = 20 },
-  { type = "item", name = "mechanical-printer",        icon = "__administratorio__/graphics/icons/mechanical-printer-v2.png", icon_size = 64, subgroup = "admin-printers", order = "a", place_result = "mechanical-printer", stack_size = 20 },
-  { type = "item", name = "printer-t1",                icon = "__administratorio__/graphics/icons/printer-t1-v2.png", icon_size = 64, subgroup = "admin-printers", order = "b", place_result = "printer-t1", stack_size = 50 },
-  { type = "item", name = "printer-t2",                icon = "__administratorio__/graphics/icons/printer-t2-v2.png", icon_size = 64, subgroup = "admin-printers", order = "c", place_result = "printer-t2", stack_size = 50 },
+  { type = "item", name = "mechanical-printer",        icon = "__administratorio-2-1-fork__/graphics/icons/mechanical-printer-v2.png", icon_size = 64, subgroup = "admin-printers", order = "a", place_result = "mechanical-printer", stack_size = 20 },
+  { type = "item", name = "printer-t1",                icon = "__administratorio-2-1-fork__/graphics/icons/printer-t1-v2.png", icon_size = 64, subgroup = "admin-printers", order = "b", place_result = "printer-t1", stack_size = 50 },
+  { type = "item", name = "printer-t2",                icon = "__administratorio-2-1-fork__/graphics/icons/printer-t2-v2.png", icon_size = 64, subgroup = "admin-printers", order = "c", place_result = "printer-t2", stack_size = 50 },
   { type = "item", name = "transit-permit-chest",      icons = building_icons.transit_permit_chest(), subgroup = "admin-transit", order = "a", stack_size = 50 },
   { type = "item", name = "passenger-wagon",           icons = {{icon = "__base__/graphics/icons/cargo-wagon.png", icon_size = 64, tint = {r=0.45, g=0.78, b=1, a=1}}}, subgroup = "train-transport", order = "z[passenger-wagon]", place_result = "passenger-wagon", stack_size = 5 },
   { type = "item", name = "boarding-platform",         icon = item_icons .. "boarding-platform.png", icon_size = 64, subgroup = "admin-transit", order = "b", place_result = "boarding-platform-placement-preview", stack_size = 20 },

@@ -4,9 +4,9 @@
 -- Printer T1: electric, printing category
 -- Printer T2: electric, printing + printing-advanced categories
 -------------------------------------------------------------------------------
-local entity_graphics = "__administratorio__/graphics/entities/"
-local sound_path = "__administratorio__/sound/buildings/"
-local icon_graphics = "__administratorio__/graphics/icons/"
+local entity_graphics = "__administratorio-2-1-fork__/graphics/entities/"
+local sound_path = "__administratorio-2-1-fork__/sound/buildings/"
+local icon_graphics = "__administratorio-2-1-fork__/graphics/icons/"
 local feature_flags = require("feature_flags")
 local planets = require("prototypes.shared.space_age_planets")
 local generated_animation_speeds = require("prototypes.shared.generated_animation_speeds")

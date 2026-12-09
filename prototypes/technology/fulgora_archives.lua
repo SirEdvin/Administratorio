@@ -13,7 +13,7 @@ data:extend({
   {
     type = "technology",
     name = "archive-recombination",
-    icon = "__administratorio__/graphics/technology/archive-recombination-v2.png",
+    icon = "__administratorio-2-1-fork__/graphics/technology/archive-recombination-v2.png",
     icon_size = 256,
     prerequisites = {"fulgora-digital-services"},
     effects = {

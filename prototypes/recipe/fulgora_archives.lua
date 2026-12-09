@@ -15,8 +15,8 @@ data:extend({
     subgroup = "archive-recovery-recipes",
     order = "a",
     icons = {
-      {icon = "__administratorio__/graphics/icons/useless-documentation.png", icon_size = 64, tint = {r = 0.72, g = 0.62, b = 0.82, a = 1}},
-      {icon = "__administratorio__/graphics/icons/redundant-rubble.png", icon_size = 64, scale = 0.34, shift = {8, 8}},
+      {icon = "__administratorio-2-1-fork__/graphics/icons/useless-documentation.png", icon_size = 64, tint = {r = 0.72, g = 0.62, b = 0.82, a = 1}},
+      {icon = "__administratorio-2-1-fork__/graphics/icons/redundant-rubble.png", icon_size = 64, scale = 0.34, shift = {8, 8}},
     },
     enabled = false,
     ingredients = {
@@ -92,7 +92,7 @@ for input_name, reassignment in pairs(reassignments) do
     name = reassignment_rules.recipe_name(input_name),
     localised_name = {"recipe-name.archive-form-reassignment", {"item-name." .. input_name}},
     localised_description = {"recipe-description.archive-form-reassignment"},
-    icon = "__administratorio__/graphics/icons/blank-form.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/blank-form.png",
     icon_size = 64,
     categories = {"archive-reassignment"},
     subgroup = "form-reassignment-recipes",

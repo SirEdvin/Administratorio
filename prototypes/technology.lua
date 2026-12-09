@@ -4,7 +4,7 @@ local gameplay_facts = require("prototypes.shared.gameplay_facts")
 local evolution_milestones = require("prototypes.shared.evolution_milestones")
 local working_hours_enabled = feature_flags.working_hours_enabled()
 local space_age_enabled = feature_flags.space_age_enabled()
-local tech_icons = "__administratorio__/graphics/technology/"
+local tech_icons = "__administratorio-2-1-fork__/graphics/technology/"
 
 local function milestone_unlock_effects(index)
   local effects = {}
@@ -101,7 +101,7 @@ data:extend({
   -- DISCOVERY: BULLSHIT (gate tech — mining bullshit ore unlocks the certificate supply chain)
   {
     type = "technology", name = "discovery-bullshit",
-    icon = "__administratorio__/graphics/icons/bullshit-ore.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/bullshit-ore.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "dubious-data-refining" },
       { type = "unlock-recipe", recipe = "basic-excuse-production" },
@@ -154,7 +154,7 @@ data:extend({
   -- ADMINISTRATIVE SCIENCE (T0 — unlocks admin science packs)
   {
     type = "technology", name = "administrative-science-research",
-    icon = "__administratorio__/graphics/icons/administrative-science-pack.png", icon_size = 256, icon_mipmaps = 4,
+    icon = "__administratorio-2-1-fork__/graphics/icons/administrative-science-pack.png", icon_size = 256, icon_mipmaps = 4,
     effects = {
       { type = "unlock-recipe", recipe = "administrative-science-pack-production" }
     },
@@ -165,7 +165,7 @@ data:extend({
   -- PRINTING TECHNOLOGY (printer T1 + rubble derivatives for downstream use)
   {
     type = "technology", name = "printing-technology",
-    icon = "__administratorio__/graphics/icons/printer-t1-v2.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/printer-t1-v2.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "printer-t1" }
     },
@@ -201,7 +201,7 @@ data:extend({
   -- T2: INDUSTRIAL PRINTING (industrial printer + bulk copy infrastructure)
   {
     type = "technology", name = "industrial-printing",
-    icon = "__administratorio__/graphics/icons/printer-t2-v2.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/printer-t2-v2.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "printer-t2" },
       { type = "unlock-recipe", recipe = "copy-blank-form" },
@@ -229,7 +229,7 @@ data:extend({
   -- T2b2: NEST PACIFICATION (hush money — suppress spawner activity with taxpayer money)
   {
     type = "technology", name = "nest-pacification",
-    icon = "__administratorio__/graphics/icons/hush-money-capsule.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/hush-money-capsule.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "hush-money-production" }
     },
@@ -240,7 +240,7 @@ data:extend({
   -- T2c: RUBBLE COMPACTION (shared processed material for multiple later branches)
   {
     type = "technology", name = "rubble-compaction",
-    icon = "__administratorio__/graphics/icons/compacted-rubble.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/compacted-rubble.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "compacted-rubble-production" },
       { type = "unlock-recipe", recipe = "compacted-rubble-electric" }
@@ -252,7 +252,7 @@ data:extend({
   -- STREAMLINED WORK ORDERS (direct draft-to-work-order printing at T1/T2 printers)
   {
     type = "technology", name = "streamlined-work-orders",
-    icon = "__administratorio__/graphics/icons/work-order.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/work-order.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "safety-work-order-printing" },
       { type = "unlock-recipe", recipe = "construction-work-order-printing" }
@@ -264,7 +264,7 @@ data:extend({
   -- T3a: OFFICE AGRICULTURE (coffee propagation and charcoal built on greenhouse output)
   {
     type = "technology", name = "office-agriculture",
-    icon = "__administratorio__/graphics/icons/coffee-bean.png", icon_size = 32,
+    icon = "__administratorio-2-1-fork__/graphics/icons/coffee-bean.png", icon_size = 32,
     effects = {
       { type = "unlock-recipe", recipe = "coffee-plantation" }
     },
@@ -286,7 +286,7 @@ data:extend({
   -- T3b: INDUSTRIAL PROPAGANDA (lies, nonsense, and credentials)
   {
     type = "technology", name = "industrial-propaganda",
-    icon = "__administratorio__/graphics/entities/propaganda-distillery/base/fuel-refinery-icon.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/entities/propaganda-distillery/base/fuel-refinery-icon.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "propaganda-distillery" },
       { type = "unlock-recipe", recipe = "politician-fluid-refining" },
@@ -301,7 +301,7 @@ data:extend({
   -- T3c: CORPORATE HOSPITALITY (breakrooms, coffee, gossip, and office drama)
   {
     type = "technology", name = "corporate-hospitality",
-    icon = "__administratorio__/graphics/icons/corporate-breakroom-v2.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/corporate-breakroom-v2.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "corporate-breakroom" },
       { type = "unlock-recipe", recipe = "greenhouse-discovery" },
@@ -316,7 +316,7 @@ data:extend({
   -- T3d: INFORMATION MANAGEMENT (turn gossip and credentials into useful paperwork)
   {
     type = "technology", name = "information-management",
-    icon = "__administratorio__/graphics/icons/data.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/data.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "data-production" },
       { type = "unlock-recipe", recipe = "good-excuse-production" }
@@ -328,7 +328,7 @@ data:extend({
   -- T3e: VERBAL APPROVALS (directives and informal management sign-off)
   {
     type = "technology", name = "verbal-approvals",
-    icon = "__administratorio__/graphics/icons/management-approval-verbal.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/management-approval-verbal.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "blank-directive-production" },
       { type = "unlock-recipe", recipe = "copy-blank-directive" },
@@ -392,7 +392,7 @@ data:extend({
   },
   {
     type = "technology", name = "synthetic-stationery",
-    icon = "__administratorio__/graphics/icons/paper.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/paper.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "synthetic-paper-production" }
     },
@@ -431,7 +431,7 @@ data:extend({
   -- T5c: BOARD MEETINGS (executive committee layer inside the Union HQ)
   {
     type = "technology", name = "board-meetings",
-    icon = "__administratorio__/graphics/icons/management-written-proposal.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/management-written-proposal.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "management-written-proposal" },
       { type = "unlock-recipe", recipe = "management-written-1st-printing" }
@@ -443,7 +443,7 @@ data:extend({
   -- T6a: EXECUTIVE REVIEW (written approvals and signed directives)
   {
     type = "technology", name = "executive-review",
-    icon = "__administratorio__/graphics/icons/management-written-work-order.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/management-written-work-order.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "management-written-work-order-production" }
     },
@@ -454,7 +454,7 @@ data:extend({
   -- T6b: RADIOLOGICAL COMPLIANCE (centrifuge-family operating paperwork)
   {
     type = "technology", name = "radiological-compliance",
-    icon = "__administratorio__/graphics/icons/radiological-work-order.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/radiological-work-order.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "radiological-work-order-production" }
     },
@@ -493,7 +493,7 @@ data:extend({
   -- T7c: FEDERAL REGULATION (codify policy into formal law)
   {
     type = "technology", name = "federal-regulation",
-    icon = "__administratorio__/graphics/icons/regulation.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/regulation.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "regulation-production" }
     },
@@ -580,7 +580,7 @@ data:extend({
   -- BITER EMPLOYMENT OFFICE (formal dispatch building — gates managed-building techs)
   {
     type = "technology", name = "biter-employment-office",
-    icon = "__administratorio__/graphics/icons/biter-station.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/biter-station.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "biter-station" },
     },
@@ -591,7 +591,7 @@ data:extend({
   -- FORMATION CENTER (unlock the training building — gate tech for all profession training)
   {
     type = "technology", name = "formation-center",
-    icon = "__administratorio__/graphics/icons/formation-center.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/formation-center.png", icon_size = 64,
     effects = {
       { type = "unlock-recipe", recipe = "formation-center" },
     },

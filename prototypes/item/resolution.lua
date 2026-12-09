@@ -1,4 +1,4 @@
-local item_icons = "__administratorio__/graphics/icons/"
+local item_icons = "__administratorio-2-1-fork__/graphics/icons/"
 local icon_layers = require("prototypes.shared.icon_layers")
 
 local function resolved_icons(ticket_name)

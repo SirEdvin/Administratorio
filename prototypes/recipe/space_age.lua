@@ -1534,7 +1534,7 @@ data:extend({
     -- No results means no main product to infer an icon from, so one is set
     -- explicitly. Without it the prototype fails to load outright.
     icons = {
-      {icon = "__administratorio__/graphics/icons/useless-documentation.png", icon_size = 64, tint = {r = 0.55, g = 0.55, b = 0.6, a = 1}},
+      {icon = "__administratorio-2-1-fork__/graphics/icons/useless-documentation.png", icon_size = 64, tint = {r = 0.55, g = 0.55, b = 0.6, a = 1}},
     },
     allow_productivity = false,
     energy_required = 2,
@@ -2169,7 +2169,7 @@ data:extend({
     categories = {"bureaucracy-certification"},
     subgroup = "admin-planet-vulcanus", order = "lc-v",
     enabled = false,
-    icon = "__administratorio__/graphics/icons/lie.png",
+    icon = "__administratorio-2-1-fork__/graphics/icons/lie.png",
     icon_size = 64,
     localised_name = {"fluid-name.lie"},
     ingredients = {
@@ -2359,7 +2359,7 @@ data:extend({
     type = "recipe", name = "capture-bureau-tourism-filter-unlock",
     categories = {"scripted-tourism-filter-unlock"},
     localised_name = {"recipe-name.capture-bureau-tourism"},
-    icon = "__administratorio__/graphics/icons/admin-desk.png", icon_size = 64,
+    icon = "__administratorio-2-1-fork__/graphics/icons/admin-desk.png", icon_size = 64,
     enabled = false, hidden = true, hidden_in_factoriopedia = true,
     hide_from_player_crafting = true, hide_from_signal_gui = true,
     unlock_results = true, auto_recycle = false,

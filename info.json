@@ -1,8 +1,8 @@
 {
-  "name": "administratorio",
-  "version": "0.8.5",
-  "title": "Administratorio",
-  "author": "Onoulade",
+  "name": "administratorio-2-1-fork",
+  "version": "0.8.6",
+  "title": "Administratorio 2.1 fork",
+  "author": "SirEdvin (fork of Onoulade's Administratorio)",
   "contact": "",
   "homepage": "https://github.com/SirEdvin/Administratorio",
   "description": "Beta overhaul where the factory grows only with proper permits. Replace biters with complainers and weapons with bureaucracy.",

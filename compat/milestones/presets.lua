@@ -140,7 +140,7 @@ function M.presets()
   end
 
   local name = space_age and "Administratorio (Space Age)" or "Administratorio"
-  local required_mods = {"administratorio"}
+  local required_mods = {"administratorio-2-1-fork"}
   if space_age then required_mods[#required_mods + 1] = "space-age" end
   if script.active_mods.quality then required_mods[#required_mods + 1] = "quality" end
   return {[name] = {required_mods = required_mods, milestones = milestones}}
